@@ -1,0 +1,2 @@
+Q7 : j'ai utilisé while, parce qu'on ne sait pas à l'avance combien d'articles seront saisis. La boucle s'arrête seulement quand le nom est vide.
+	•	Q8 : sans correction, un nom vide dès le début donnait un récapitulatif à 0 partout, ce qui n'a pas de sens. J'ai ajouté un test if nombre == 0 qui affiche « Aucun article saisi » et arrête le programme.

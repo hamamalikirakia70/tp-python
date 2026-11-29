@@ -1,0 +1,2 @@
+trier_par_valeur : sort ou sorted ? J'ai utilisé sorted. Il renvoie une nouvelle liste et laisse le stock dans son ordre d'origine. Avec sort, le stock reçu aurait été trié en place, donc modifié, et la fonction aurait renvoyé None au lieu d'une liste.
+	•	vendre modifie-t-elle la liste reçue ? Oui. Un tuple ne se modifie pas, donc elle remplace le tuple de l'article, à sa position, par un nouveau tuple avec la quantité diminuée. La docstring l'indique.
